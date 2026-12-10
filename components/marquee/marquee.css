@@ -1,0 +1,26 @@
+.marquee-wrap { position: relative; }
+.marquee { overflow: hidden; padding-block: var(--space-2); -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%); }
+.marquee__track { display: flex; width: max-content; animation: marquee-slide var(--marquee-duration, 60s) linear infinite; will-change: transform; }
+.marquee__group { display: flex; flex-shrink: 0; gap: var(--space-3); padding-right: var(--space-3); }
+.marquee__group li { flex-shrink: 0; }
+.marquee-wrap:hover .marquee__track, .marquee-wrap:focus-within .marquee__track, .marquee-wrap:active .marquee__track, .marquee-wrap.is-paused .marquee__track { animation-play-state: paused; }
+@keyframes marquee-slide { to { transform: translateX(-50%); } }
+
+.mchip { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2) var(--space-5) var(--space-2) var(--space-2); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-pill); transition: border-color 0.15s, box-shadow 0.15s; }
+.mchip:hover { border-color: var(--orange); box-shadow: 0 6px 18px rgba(23, 32, 51, 0.08); }
+.mchip__img { width: 48px; height: 48px; border-radius: 50%; overflow: hidden; flex-shrink: 0; background: var(--orange-light); }
+.mchip__img img { width: 100%; height: 100%; object-fit: cover; }
+.mchip__text { display: grid; gap: 1px; }
+.mchip__name { font-family: var(--font-heading); font-size: var(--fs-400); font-weight: 700; white-space: nowrap; }
+.mchip__meta { display: inline-flex; align-items: center; gap: 4px; font-size: var(--fs-300); color: var(--text-muted); white-space: nowrap; }
+.mchip__meta svg { color: var(--orange); fill: var(--orange); }
+
+.marquee__pause { position: absolute; right: max(var(--space-4), calc((100vw - var(--container)) / 2 + var(--space-5))); top: -44px; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #E4DED8; background: var(--surface); }
+.marquee__pause:hover { border-color: var(--text-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+  .marquee__track { animation: none; }
+  .marquee__group[aria-hidden="true"], .marquee__pause { display: none; }
+}
+@media (max-width: 640px) { .mchip__img { width: 42px; height: 42px; } .marquee__pause { top: -42px; } }

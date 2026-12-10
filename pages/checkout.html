@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | RestaurantHub</title>
+  <meta name="description" content="Confirm your delivery details and place a demo order.">
+  <meta name="theme-color" content="#F36B3F">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RestaurantHub">
+  <meta property="og:title" content="Checkout | RestaurantHub">
+  <meta property="og:description" content="Confirm your delivery details and place a demo order.">
+  <meta name="twitter:card" content="summary">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/icons/icon-192.png">
+  <link rel="icon" href="../assets/images/brand/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../components/header/header.css">
+  <link rel="stylesheet" href="../components/footer/footer.css">
+  <link rel="stylesheet" href="../components/restaurant-card/restaurant-card.css">
+  <link rel="stylesheet" href="../components/food-card/food-card.css">
+  <link rel="stylesheet" href="../components/category-navigation/category-navigation.css">
+  <link rel="stylesheet" href="../components/modal/modal.css">
+  <link rel="stylesheet" href="../components/toast/toast.css">
+  <link rel="stylesheet" href="../components/marquee/marquee.css">
+  <link rel="stylesheet" href="../components/rail/rail.css">
+  <link rel="stylesheet" href="../components/ranked-list/ranked-list.css">
+  <link rel="stylesheet" href="../components/bottom-nav/bottom-nav.css">
+  <link rel="stylesheet" href="../components/carousel/carousel.css">
+  <link rel="stylesheet" href="../components/ad-player/ad-player.css">
+  <link rel="stylesheet" href="../components/cart-drawer/cart-drawer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script type="module" src="../js/app.js"></script>
+</head>
+<body data-root="../" data-page="checkout">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-head">
+        <h1>Checkout</h1>
+        <p>This is a demo: no real order is sent and no payment is taken.</p>
+      </div>
+      <div class="page-body">
+        <div class="checkout-layout" data-checkout-layout>
+          <form class="form checkout-form" data-checkout-form novalidate>
+            <fieldset>
+              <legend>Your details</legend>
+              <div class="field">
+                <label class="field__label" for="ck-name">Full name</label>
+                <input class="field__input" id="ck-name" name="customerName" type="text" autocomplete="name" aria-describedby="ck-name-error">
+                <p class="field__error" id="ck-name-error" data-error-for="customerName"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="ck-phone">Phone number</label>
+                <input class="field__input" id="ck-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="ck-phone-error">
+                <p class="field__error" id="ck-phone-error" data-error-for="phone"></p>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Delivery</legend>
+              <div class="field">
+                <label class="field__label" for="ck-location">Delivery location</label>
+                <input class="field__input" id="ck-location" name="location" type="text" list="campus-places" maxlength="120" placeholder="e.g. Male hostel area, Room 12" aria-describedby="ck-location-error">
+                <datalist id="campus-places"></datalist>
+                <p class="field__error" id="ck-location-error" data-error-for="location"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="ck-notes">Delivery instructions <span class="text-muted">(optional)</span></label>
+                <textarea class="field__input" id="ck-notes" name="instructions" maxlength="200" placeholder="Landmarks, gate, call on arrival..." aria-describedby="ck-notes-error"></textarea>
+                <p class="field__error" id="ck-notes-error" data-error-for="instructions"></p>
+              </div>
+            </fieldset>
+
+            <fieldset data-rewards-box hidden>
+              <legend>Use your coins</legend>
+              <p class="field__hint" data-coin-line></p>
+              <div class="coin-slider" data-coin-slider hidden>
+                <label class="field__label" for="ck-coins">Coins to use: <output data-coin-output for="ck-coins">0</output></label>
+                <input id="ck-coins" name="redeemCoins" type="range" min="0" max="0" step="5" value="0">
+                <p class="field__hint" data-coin-hint></p>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Payment</legend>
+              <label class="pay-option"><input type="radio" name="paymentMethod" value="pod" checked><div><strong>Pay on delivery</strong><span>Pay when your order arrives.</span></div></label>
+              <label class="pay-option"><input type="radio" name="paymentMethod" value="demo"><div><strong>Demo payment</strong><span>Simulated only. No card details are collected and no money moves.</span></div></label>
+              <p class="field__error" data-error-for="paymentMethod"></p>
+            </fieldset>
+
+            <p class="form-message" data-form-message role="alert" hidden></p>
+            <button class="btn btn--primary btn--lg btn--block" type="submit">Place demo order</button>
+          </form>
+          <aside class="summary" data-checkout-summary aria-label="Order summary"></aside>
+        </div>
+
+        <div class="empty-state" data-checkout-empty hidden>
+          <h2 class="empty-state__title">Nothing to check out</h2>
+          <p>Your cart is empty. Add some food first, then come back here.</p>
+          <a class="btn btn--primary" href="../index.html#discover">Explore restaurants</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

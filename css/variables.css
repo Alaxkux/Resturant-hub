@@ -1,0 +1,49 @@
+/* Design tokens. Every colour, size and radius used in the project comes from here. */
+:root {
+  --orange: #F36B3F;
+  --orange-dark: #DF552D;
+  --orange-light: #FFF0E9;
+  --orange-action: #C74A25; /* filled buttons: white text on this passes WCAG AA */
+  --orange-action-hover: #AE3E1D;
+  --orange-text: #B83F18;
+  --text-faint: #7B8495; /* brief's secondary grey: only for large decorative text */ /* orange used for small text */
+  --bg: #FBFAF8;
+  --surface: #FFFFFF;
+  --text: #172033;
+  --text-muted: #5E6A7D; /* slightly deeper than the #7B8495 brief so small text passes WCAG AA contrast */
+  --border: #F0ECE8;
+  --success: #23966A;
+  --success-text: #17694B;
+  --dark: #202838;
+  --danger: #C0392B;
+
+  --font-heading: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+
+  --fs-300: 0.8125rem;
+  --fs-400: 0.9375rem;
+  --fs-500: 1rem;
+  --fs-600: 1.125rem;
+  --fs-700: 1.5rem;
+  --fs-800: clamp(1.75rem, 1.2rem + 2vw, 2.5rem);
+  --fs-900: clamp(2.25rem, 1.4rem + 4vw, 4rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 5rem;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-pop: 0 12px 32px rgba(23, 32, 51, 0.12);
+  --header-height: 68px;
+  --container: 1240px;
+  --focus-ring: 0 0 0 3px rgba(243, 107, 63, 0.35);
+}

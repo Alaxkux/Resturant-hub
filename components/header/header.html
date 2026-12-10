@@ -1,0 +1,65 @@
+<header class="site-header" data-header>
+  <div class="site-header__inner container">
+    <a class="brand" data-link="index.html" aria-label="RestaurantHub, go to homepage">
+      <img class="brand__mark" data-src="assets/images/brand/logo.svg" alt="" width="34" height="34">
+      <span class="brand__name">Restaurant<span class="brand__accent">Hub</span></span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary" data-site-nav>
+      <a data-link="index.html" data-nav="home">Restaurants</a>
+      <a data-link="pages/rewards.html" data-nav="rewards">Rewards</a>
+      <a data-link="pages/favourites.html" data-nav="favourites">Favourites</a>
+      <a data-link="pages/orders.html" data-nav="orders">My orders</a>
+      <div class="site-nav__account" data-mobile-account></div>
+    </nav>
+
+    <form class="header-search" id="header-search" role="search" data-header-search>
+      <label class="visually-hidden" for="header-search-input">Search restaurants and meals</label>
+      <svg class="header-search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="header-search-input" name="q" type="search" autocomplete="off" maxlength="80" placeholder="Find a meal, restaurant or craving..." role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-suggestions">
+      <ul class="suggest" id="search-suggestions" role="listbox" aria-label="Search suggestions" data-suggestions hidden></ul>
+    </form>
+
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" type="button" data-search-toggle aria-label="Search" aria-expanded="false" aria-controls="header-search">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+
+      <a class="coin-chip" data-link="pages/rewards.html" data-coin-chip aria-label="Your coins" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></svg>
+        <span data-coin-balance>0</span>
+      </a>
+
+      <div class="notif">
+        <button class="icon-btn" type="button" data-notification-toggle aria-label="Notifications" aria-expanded="false" aria-controls="notification-panel">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8Z"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></svg>
+          <span class="count-badge" data-notification-count hidden>0</span>
+        </button>
+        <div class="notif-panel" id="notification-panel" data-notification-panel role="region" aria-label="Notifications" hidden>
+          <div class="notif-panel__head">
+            <h2>Notifications</h2>
+            <button class="notif-panel__markall" type="button" data-mark-all-read>Mark all as read</button>
+          </div>
+          <ul class="notif-list" data-notification-list></ul>
+        </div>
+      </div>
+
+      <a class="icon-btn" data-link="pages/cart.html" data-nav="cart" aria-label="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.5l2.2 11h10.1l2-8H6.4"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>
+        <span class="count-badge" data-cart-count hidden>0</span>
+      </a>
+
+      <div class="account">
+        <button class="account__toggle" type="button" data-account-toggle aria-expanded="false" aria-controls="account-menu">
+          <span class="avatar" data-avatar aria-hidden="true"></span>
+          <span class="account__label" data-account-label>Account</span>
+        </button>
+        <ul class="account__menu" id="account-menu" data-account-menu hidden></ul>
+      </div>
+
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>

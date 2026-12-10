@@ -1,0 +1,9 @@
+/* Shared breakpoints. Component-specific rules live beside each component and in pages.css. */
+@media (max-width: 768px) {
+  .container { padding-inline: var(--space-4); }
+  .page-section { padding-block: var(--space-6); }
+  .page-head { padding-block: var(--space-6) var(--space-4); }
+}
+@media (max-width: 360px) {
+  .container { padding-inline: var(--space-3); }
+}

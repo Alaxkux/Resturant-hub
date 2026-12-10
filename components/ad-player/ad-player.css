@@ -1,0 +1,12 @@
+.adplayer { display: grid; gap: var(--space-3); }
+.adcard { position: relative; display: grid; gap: var(--space-2); justify-items: start; padding: var(--space-5); border-radius: var(--radius-md); color: #fff; background: linear-gradient(135deg, var(--ad-a), var(--ad-b)); overflow: hidden; min-height: 220px; align-content: end; }
+.adcard__tag { position: absolute; top: var(--space-3); left: var(--space-4); font-size: 0.75rem; letter-spacing: 0.04em; opacity: 0.85; }
+.adcard__mark { position: absolute; top: var(--space-4); right: var(--space-4); display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: rgba(255, 255, 255, 0.18); font-family: var(--font-heading); font-weight: 800; font-size: 1.75rem; }
+.adcard__sponsor { font-size: var(--fs-300); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.9; }
+.adcard__headline { font-size: var(--fs-700); line-height: 1.1; text-wrap: balance; }
+.adcard__body { opacity: 0.92; font-size: var(--fs-400); }
+.adcard__cta { margin-top: var(--space-2); padding: 8px 16px; border-radius: var(--radius-pill); background: #fff; color: #172033; font-weight: 700; font-size: var(--fs-300); }
+.adplayer__bar { height: 8px; border-radius: 99px; background: var(--border); overflow: hidden; }
+.adplayer__fill { display: block; height: 100%; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform 0.2s linear; }
+.adplayer__label { font-weight: 600; text-align: center; }
+.adplayer__note { font-size: var(--fs-300); color: var(--text-muted); text-align: center; max-width: none; }

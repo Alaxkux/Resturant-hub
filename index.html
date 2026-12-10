@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Good food. Good mood. Right around campus. | RestaurantHub</title>
+  <meta name="description" content="Discover campus food spots around the University of Ilorin: browse restaurants, save favourites and place demo orders.">
+  <meta name="theme-color" content="#F36B3F">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RestaurantHub">
+  <meta property="og:title" content="Good food. Good mood. Right around campus. | RestaurantHub">
+  <meta property="og:description" content="Discover campus food spots around the University of Ilorin: browse restaurants, save favourites and place demo orders.">
+  <meta name="twitter:card" content="summary">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+  <link rel="icon" href="./assets/images/brand/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/typography.css">
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="./components/header/header.css">
+  <link rel="stylesheet" href="./components/footer/footer.css">
+  <link rel="stylesheet" href="./components/carousel/carousel.css">
+  <link rel="stylesheet" href="./components/restaurant-card/restaurant-card.css">
+  <link rel="stylesheet" href="./components/food-card/food-card.css">
+  <link rel="stylesheet" href="./components/category-navigation/category-navigation.css">
+  <link rel="stylesheet" href="./components/modal/modal.css">
+  <link rel="stylesheet" href="./components/toast/toast.css">
+  <link rel="stylesheet" href="./components/marquee/marquee.css">
+  <link rel="stylesheet" href="./components/rail/rail.css">
+  <link rel="stylesheet" href="./components/ranked-list/ranked-list.css">
+  <link rel="stylesheet" href="./components/bottom-nav/bottom-nav.css">
+  <link rel="stylesheet" href="./components/ad-player/ad-player.css">
+  <link rel="stylesheet" href="./components/cart-drawer/cart-drawer.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body data-root="./" data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="promo" aria-label="Campus food highlights">
+      <div class="container" data-promo-carousel></div>
+    </section>
+
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="hero__label" data-enter>YOUR CAMPUS FOOD GUIDE</p>
+          <h1 id="hero-heading" data-enter>Good food. Good mood. Right around campus.</h1>
+          <p class="hero__lead" data-enter>Discover your favourite campus spots and get something delicious today.</p>
+          <a class="btn btn--primary btn--lg" href="#discover" data-enter>Explore restaurants</a>
+        </div>
+        <div class="hero__media" data-hero-media>
+          <p class="hero__chip">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>
+            <span data-hero-count>30+ campus food spots</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="campus-strip" data-reveal>
+      <div class="container campus-strip__inner">
+        <p class="campus-strip__place">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>
+          Serving the University of Ilorin community
+        </p>
+        <p class="campus-strip__note">Independent demo project. Not affiliated with or endorsed by the University of Ilorin.</p>
+      </div>
+    </div>
+
+    <section class="stats" aria-label="RestaurantHub at a glance">
+      <div class="container stats__inner">
+        <div class="stat"><p class="stat__num" data-stat="restaurants">32</p><p class="stat__label">campus food spots</p></div>
+        <div class="stat"><p class="stat__num" data-stat="dishes">320</p><p class="stat__label">dishes across the menus</p></div>
+        <div class="stat"><p class="stat__num"><span data-stat="delivery">24</span><small> min</small></p><p class="stat__label">average delivery time</p></div>
+      </div>
+      <p class="container stats__note">Sample data for this demo.</p>
+    </section>
+
+    <section class="favs" aria-labelledby="favs-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Student favourites</p>
+          <h2 id="favs-heading">Loved around campus</h2>
+        </div>
+      </div>
+      <div data-marquee></div>
+    </section>
+
+    <section class="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="categories-heading">What are you craving?</h2>
+        </div>
+        <div class="cat-row" data-category-nav role="group" aria-label="Filter by category"></div>
+      </div>
+    </section>
+
+    <div data-curated>
+      <div class="container"><div class="rails" data-rails></div></div>
+
+      <section class="top10" aria-labelledby="top10-heading">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Ranked</p>
+            <h2 id="top10-heading">Top 10 on campus</h2>
+            <p class="section-head__sub">The best-rated spots right now.</p>
+            <p class="section-note">Ranked by sample rating. A real launch would use student reviews.</p>
+          </div>
+          <div data-top-list></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="discover" id="discover" aria-labelledby="discover-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="discover-heading">Popular around you</h2>
+          <p class="section-head__sub">Discover the campus favourites students love.</p>
+          <p class="section-note">All restaurants, ratings, prices and hours are fictional samples.</p>
+        </div>
+      </div>
+
+      <div class="chipbar" data-chipbar>
+        <div class="container"><div class="chips" data-chips role="group" aria-label="Quick filters"></div></div>
+      </div>
+
+      <div class="container">
+        <div class="toolbar">
+          <p class="toolbar__count" data-result-count aria-live="polite"></p>
+          <div class="toolbar__controls">
+            <button class="link-btn" type="button" data-clear-filters hidden>Clear all filters</button>
+            <label class="toolbar__sort"><span>Sort by</span><select data-sort></select></label>
+          </div>
+        </div>
+
+        <div class="rgrid" data-restaurant-grid></div>
+
+        <div class="empty-state" data-empty hidden>
+          <h3 class="empty-state__title">No restaurants match that</h3>
+          <p>Try a different word, another category, or clear your filters to see everything.</p>
+          <button class="btn btn--primary" type="button" data-empty-clear>Clear all filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" aria-labelledby="how-heading">
+      <div class="container how__inner" data-reveal>
+        <div class="how__intro">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-heading">From craving to doorstep in three steps</h2>
+          <p>Order from one place or several in a single checkout. This is a demo, so nothing is sent to a real restaurant.</p>
+          <a class="btn btn--primary" href="#discover">Start exploring</a>
+        </div>
+        <ol class="how__steps">
+          <li><span class="how__num" aria-hidden="true">01</span><div><h3>Find something good</h3><p>Search a dish, tap a craving or switch on a quick filter like Open now or Under 25 min.</p></div></li>
+          <li><span class="how__num" aria-hidden="true">02</span><div><h3>Fill your cart</h3><p>Mix restaurants if you like. You pay one delivery fee per restaurant, never per item.</p></div></li>
+          <li><span class="how__num" aria-hidden="true">03</span><div><h3>Follow your order</h3><p>Place a demo order and watch its status move from placed to preparing to completed.</p></div></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

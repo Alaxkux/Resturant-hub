@@ -1,0 +1,6 @@
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--space-5); }
+.page-section { padding-block: var(--space-7); }
+.page-head { padding-block: var(--space-7) var(--space-5); }
+.page-head h1 { font-size: var(--fs-800); }
+.page-head p { margin-top: var(--space-2); color: var(--text-muted); }
+.page-body { padding-bottom: var(--space-7); }
